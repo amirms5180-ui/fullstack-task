@@ -8,7 +8,7 @@ export default function Header() {
   const title = menuItems.find((item) => item.href === pathname)?.label ?? "Dashboard";
 
   return (
-    <header className="flex items-center justify-between bg-white px-6 py-4">
+    <header className="flex items-center justify-between bg-white px-6 py-4 h-[80px]">
       <h1 className="text-2xl font-bold">{title}</h1>
       <div className="flex ">
         <Image

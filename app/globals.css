@@ -91,7 +91,55 @@
   --color-error-10: #fee4e2;
   --color-error-11: #fef3f2;
   --color-error-12: #fffbfa;
+
+  
+  /* Headings */
+  --text-h1: 54px;
+  --text-h1--line-height: 81px;
+  --text-h2: 50px;
+  --text-h2--line-height: 75px;
+  --text-h3: 40px;
+  --text-h3--line-height: 60px;
+  --text-h4: 36px;
+  --text-h4--line-height: 54px;
+  --text-h5: 30px;
+  --text-h5--line-height: 45px;
+  --text-h6: 24px;
+  --text-h6--line-height: 36px;
+
+  /* Subtitle و Body */
+  --text-subtitle: 20px;
+  --text-subtitle--line-height: 30px;
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 27px;
+  --text-body-md: 16px;
+  --text-body-md--line-height: 24px;
+  --text-body-sm: 14px;
+  --text-body-sm--line-height: 21px;
+  --text-body-sm1: 13px;
+  --text-body-sm1--line-height: 20px;
+
+  /* Caption */
+  --text-caption-1: 18px;
+  --text-caption-1--line-height: 27px;
+  --text-caption-2: 16px;
+  --text-caption-2--line-height: 24px;
+  --text-caption-3: 14px;
+  --text-caption-3--line-height: 21px;
+  
+  
+  /* Shadows:*/
+  --shadow-drop-1: 0px 4px 10px rgb(0 0 0 / 0.04);
+  --shadow-drop-2: 0px 2px 13px rgb(0 0 0 / 0.07);
+  --shadow-drop-3: 0px 0px 9px rgb(0 0 0 / 0.11);
+  --shadow-drop-4: 0px 4px 13px rgb(0 0 0 / 0.11);
+  --shadow-drop-5: 0px 0px 24px rgb(0 0 0 / 0.17);
+  --shadow-drop-6: 0px -4px 10px rgb(0 0 0 / 0.14);
+  --shadow-drop-7: 4px -4px 16px rgb(0 0 0 / 0.09);
+  --shadow-drop-8: 4px 4px 4px rgb(0 0 0 / 0.15);
+
 }
+
 
 @media (prefers-color-scheme: dark) {
   :root {

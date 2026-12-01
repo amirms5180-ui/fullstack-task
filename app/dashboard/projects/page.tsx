@@ -1,5 +1,7 @@
-export default function(){
-    return(
-        <h1>project</h1>
-    )
+export default function () {
+  return (
+    <header>
+      <h2>Add project</h2>
+    </header>
+  );
 }
