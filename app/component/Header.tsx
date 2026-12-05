@@ -3,12 +3,13 @@
 import { usePathname } from "next/navigation";
 import { menuItems } from "../component/sidebar";   
 import Image from "next/image";
+
 export default function Header() {
   const pathname = usePathname();
   const title = menuItems.find((item) => item.href === pathname)?.label ?? "Dashboard";
 
   return (
-    <header className="flex items-center justify-between bg-white px-6 py-4 h-[80px]">
+    <header className="flex items-center justify-between bg-white px-6 py-4 h-20">
       <h1 className="text-2xl font-bold">{title}</h1>
       <div className="flex ">
         <Image

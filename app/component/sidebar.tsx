@@ -39,7 +39,7 @@ export default function Sidebar() {
         <p className="text-2xl font-bold leading-none">Planix</p>
       </div>
 
-      <nav className="mt-6 flex flex-col gap-1">
+      <nav className="mt-6 flex flex-col gap-1 ">
         {menuItems.map(({ href, label, Icon }) => {
           const isActive = pathname === href;
 
@@ -49,7 +49,7 @@ export default function Sidebar() {
               href={href}
               className={`relative flex items-center gap-3 rounded-xl p-3 transition ${
                 isActive
-                  ? "border bg-primary-12 font-bold text-primary-05"
+                  ? "border bg-primary-12 font-bold text-primary-05 whitespace-nowrap"
                   : "font-medium text-black-08 hover:bg-primary-12 hover:text-primary-05"
               }`}
             >
