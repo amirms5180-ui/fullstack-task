@@ -4,21 +4,24 @@ import { useState } from "react";
 import { Icontask } from "@/app/component/icons";
 import { Icongrid } from "@/app/component/icons";
 import Button from "../buttons";
+import { useRouter } from "next/navigation";
+
 
 const platforms = ["Web", "Mobile", "Desktop"];
 export default function Client() {
   const [value, setValue] = useState("");
+  const router = useRouter(); 
 
   return (
     <>
       <header className="flex justify-between pr-6">
         <div className="flex items-center gap-2">
-          <span className="from-primary-05 to-secondary-07 block h-[10px] w-[10px] rounded-full bg-gradient-to-br" />
+          <span className="from-primary-05 to-secondary-07 block h-2.5 w-2.5 rounded-full bg-linear-to-br" />
           <h1 className="text-xl font-semibold"> Clients</h1>
         </div>
 
         <div className="flex gap-4">
-          <div className="border-black-10 bg-black-12 shadow-drop-2 focus-within:border-primary-05 flex w-[302px] items-center gap-2 rounded-xl border px-3">
+          <div className="border-black-10 bg-black-12 shadow-drop-2 focus-within:border-primary-05 flex w-75.5 items-center gap-2 rounded-xl border px-3">
             <Image
               src="/images/icon-search.svg"
               alt=""
@@ -35,7 +38,7 @@ export default function Client() {
             <select
               value={value}
               onChange={(e) => setValue(e.target.value)}
-              className="border-black-10 bg-black-12 text-body-md text-black-08 shadow-drop-2 h-[54px] w-full cursor-pointer appearance-none rounded-xl border px-5 pr-12 outline-none"
+              className="border-black-10 bg-black-12 text-body-md text-black-08 shadow-drop-2 h-13.5 w-full cursor-pointer appearance-none rounded-xl border px-5 pr-12 outline-none"
             >
               <option value="" disabled>
                 Select Platform
@@ -57,7 +60,11 @@ export default function Client() {
             <span className="bg-black-09 block h-4 w-px" />
             <Icongrid />
           </div>
-          <Button className="shadow-drop-2" size={"large"}>
+          <Button
+            className="shadow-drop-2"
+            onClick={() => router.push("/dashboard/clients/addclient")}
+            size={"large"}
+          >
             Add Client
           </Button>
         </div>

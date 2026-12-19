@@ -15,7 +15,11 @@ import {
 
 export const menuItems = [
   { href: "/dashboard", label: "Dashboard", Icon: IconDashbord },
-  { href: "/dashboard/projects", label: "Project Management", Icon: IconProject },
+  {
+    href: "/dashboard/projects",
+    label: "Project Management",
+    Icon: IconProject,
+  },
   { href: "/dashboard/clients", label: "Client Management", Icon: IconClient },
   { href: "/dashboard/leads", label: "Lead Management", Icon: IconLead },
   { href: "/dashboard/inbox", label: "Inbox", Icon: IconInbox },
@@ -36,12 +40,15 @@ export default function Sidebar() {
           width={44}
           height={44}
         />
-        <p className="text-2xl font-bold leading-none">Planix</p>
+        <p className="text-2xl leading-none font-bold">Planix</p>
       </div>
 
-      <nav className="mt-6 flex flex-col gap-1 ">
+      <nav className="mt-6 flex flex-col gap-1">
         {menuItems.map(({ href, label, Icon }) => {
-          const isActive = pathname === href;
+          const isActive =
+            href === "/dashboard"
+              ? pathname === href
+              : pathname.startsWith(href);
 
           return (
             <Link
@@ -49,12 +56,12 @@ export default function Sidebar() {
               href={href}
               className={`relative flex items-center gap-3 rounded-xl p-3 transition ${
                 isActive
-                  ? "border bg-primary-12 font-bold text-primary-05 whitespace-nowrap"
-                  : "font-medium text-black-08 hover:bg-primary-12 hover:text-primary-05"
+                  ? "bg-primary-12 text-primary-05 border font-bold whitespace-nowrap"
+                  : "text-black-08 hover:bg-primary-12 hover:text-primary-05 font-medium"
               }`}
             >
               {isActive && (
-                <span className="absolute left-0 top-1/2 h-6 w-0.5 -translate-y-1/2 rounded-r-full bg-primary-05" />
+                <span className="bg-primary-05 absolute top-1/2 left-0 h-6 w-0.5 -translate-y-1/2 rounded-r-full" />
               )}
               <Icon />
               <span>{label}</span>

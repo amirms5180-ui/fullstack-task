@@ -299,3 +299,712 @@ export function Icontask() {
     </svg>
   );
 }
+export function Edit() {
+  return (
+    <svg
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <rect width="24" height="24" rx="6" fill="none" />
+      <path
+        d="M12.9479 7.07931L6.79044 13.5968C6.55794 13.8443 6.33294 14.3318 6.28794 14.6693L6.01044 17.0993C5.91294 17.9768 6.54294 18.5768 7.41294 18.4268L9.82794 18.0143C10.1654 17.9543 10.6379 17.7068 10.8704 17.4518L17.0279 10.9343C18.0929 9.80931 18.5729 8.52681 16.9154 6.95931C15.2654 5.40681 14.0129 5.95431 12.9479 7.07931Z"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="currentColor"
+      />
+      <path
+        d="M12.668 7.5376C12.9905 9.6076 14.6705 11.1901 16.7555 11.4001Z"
+        fill="#6A6A6A"
+      />
+      <path
+        d="M12.668 7.5376C12.9905 9.6076 14.6705 11.1901 16.7555 11.4001"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="currentColor"
+      />
+    </svg>
+  );
+}
+export function Trash() {
+  return (
+    <svg
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <rect width="24" height="24" rx="6" fill="none" />
+      <path
+        d="M18.75 7.48486C16.2525 7.23736 13.74 7.10986 11.235 7.10986C9.75 7.10986 8.265 7.18486 6.78 7.33486L5.25 7.48486"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="currentColor"
+      />
+      <path
+        d="M9.375 6.7275L9.54 5.745C9.66 5.0325 9.75 4.5 11.0175 4.5H12.9825C14.25 4.5 14.3475 5.0625 14.46 5.7525L14.625 6.7275"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="currentColor"
+      />
+      <path
+        d="M17.1375 9.85498L16.65 17.4075C16.5675 18.585 16.5 19.5 14.4075 19.5H9.59255C7.50005 19.5 7.43255 18.585 7.35005 17.4075L6.86255 9.85498"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="currentColor"
+      />
+      <path
+        d="M10.7476 15.375H13.2451"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="currentColor"
+      />
+      <path
+        d="M10.125 12.375H13.875"
+        stroke-width="1.5"
+        strokeLinecap="round"
+        stroke-linejoin="round"
+        stroke="currentColor"
+      />
+    </svg>
+  );
+}
+export function IconListActive() {
+  return (
+    <svg
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <use href="#stroke0_12137_18465" fill="#4165B7" />
+      <mask id="stroke1_12137_18465" fill="white">
+        <use href="#stroke0_12137_18465" />
+      </mask>
+      <path
+        d="M16.19 2H7.81C4.17 2 2 4.17 2 7.81V16.19C2 19.83 4.17 22 7.81 22H16.19C19.83 22 22 19.83 22 16.19V7.81C22 4.17 19.83 2 16.19 2ZM9.97 14.9L7.72 17.15C7.57 17.3 7.38 17.37 7.19 17.37C7 17.37 6.8 17.3 6.66 17.15L5.91 16.4C5.61 16.11 5.61 15.63 5.91 15.34C6.2 15.05 6.67 15.05 6.97 15.34L7.19 15.56L8.91 13.84C9.2 13.55 9.67 13.55 9.97 13.84C10.26 14.13 10.26 14.61 9.97 14.9ZM9.97 7.9L7.72 10.15C7.57 10.3 7.38 10.37 7.19 10.37C7 10.37 6.8 10.3 6.66 10.15L5.91 9.4C5.61 9.11 5.61 8.63 5.91 8.34C6.2 8.05 6.67 8.05 6.97 8.34L7.19 8.56L8.91 6.84C9.2 6.55 9.67 6.55 9.97 6.84C10.26 7.13 10.26 7.61 9.97 7.9ZM17.56 16.62H12.31C11.9 16.62 11.56 16.28 11.56 15.87C11.56 15.46 11.9 15.12 12.31 15.12H17.56C17.98 15.12 18.31 15.46 18.31 15.87C18.31 16.28 17.98 16.62 17.56 16.62ZM17.56 9.62H12.31C11.9 9.62 11.56 9.28 11.56 8.87C11.56 8.46 11.9 8.12 12.31 8.12H17.56C17.98 8.12 18.31 8.46 18.31 8.87C18.31 9.28 17.98 9.62 17.56 9.62Z"
+        stroke-width="2"
+        stroke="#4165B7"
+        mask="url(#stroke1_12137_18465)"
+      />
+      <defs>
+        <path
+          id="stroke0_12137_18465"
+          d="M16.19 2H7.81C4.17 2 2 4.17 2 7.81V16.19C2 19.83 4.17 22 7.81 22H16.19C19.83 22 22 19.83 22 16.19V7.81C22 4.17 19.83 2 16.19 2ZM9.97 14.9L7.72 17.15C7.57 17.3 7.38 17.37 7.19 17.37C7 17.37 6.8 17.3 6.66 17.15L5.91 16.4C5.61 16.11 5.61 15.63 5.91 15.34C6.2 15.05 6.67 15.05 6.97 15.34L7.19 15.56L8.91 13.84C9.2 13.55 9.67 13.55 9.97 13.84C10.26 14.13 10.26 14.61 9.97 14.9ZM9.97 7.9L7.72 10.15C7.57 10.3 7.38 10.37 7.19 10.37C7 10.37 6.8 10.3 6.66 10.15L5.91 9.4C5.61 9.11 5.61 8.63 5.91 8.34C6.2 8.05 6.67 8.05 6.97 8.34L7.19 8.56L8.91 6.84C9.2 6.55 9.67 6.55 9.97 6.84C10.26 7.13 10.26 7.61 9.97 7.9ZM17.56 16.62H12.31C11.9 16.62 11.56 16.28 11.56 15.87C11.56 15.46 11.9 15.12 12.31 15.12H17.56C17.98 15.12 18.31 15.46 18.31 15.87C18.31 16.28 17.98 16.62 17.56 16.62ZM17.56 9.62H12.31C11.9 9.62 11.56 9.28 11.56 8.87C11.56 8.46 11.9 8.12 12.31 8.12H17.56C17.98 8.12 18.31 8.46 18.31 8.87C18.31 9.28 17.98 9.62 17.56 9.62Z"
+        />
+      </defs>
+    </svg>
+  );
+}
+export function IconListInactive() {
+  return (
+    <svg
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12.3701 8.87988H17.6201"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#525252"
+      />
+      <path
+        d="M6.37988 8.87988L7.12988 9.62988L9.37988 7.37988"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#525252"
+      />
+      <path
+        d="M12.3701 15.8799H17.6201"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#525252"
+      />
+      <path
+        d="M6.37988 15.8799L7.12988 16.6299L9.37988 14.3799"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#525252"
+      />
+      <path
+        d="M9 22H15C20 22 22 20 22 15V9C22 4 20 2 15 2H9C4 2 2 4 2 9V15C2 20 4 22 9 22Z"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#525252"
+      />
+    </svg>
+  );
+}
+export function IconGridActive() {
+  return (
+    <svg
+      width="26"
+      height="26"
+      viewBox="0 0 26 26"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12.1873 13.8125V23.8333H8.46067C4.51734 23.8333 2.1665 21.4825 2.1665 17.5392V13.8125H12.1873V13.8125Z"
+        fill="#4165B7"
+      />
+      <path
+        d="M23.8333 8.46067V12.1873H13.8125V2.1665H17.5392C21.4825 2.1665 23.8333 4.51734 23.8333 8.46067Z"
+        fill="#4165B7"
+      />
+      <path
+        d="M12.1873 2.1665V12.1873H2.1665V8.46067C2.1665 4.51734 4.51734 2.1665 8.46067 2.1665H12.1873Z"
+        fill="#4165B7"
+      />
+      <path
+        d="M23.8333 13.8125V17.5392C23.8333 21.4825 21.4825 23.8333 17.5392 23.8333H13.8125V13.8125H23.8333Z"
+        fill="#4165B7"
+      />
+    </svg>
+  );
+}
+
+export function IconGridInactive() {
+  return (
+    <svg
+      width="26"
+      height="26"
+      viewBox="0 0 26 26"
+      fill="#4165B7"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M16.25 24.6457H9.74996C3.86746 24.6457 1.35413 22.1323 1.35413 16.2498V9.74984C1.35413 3.86734 3.86746 1.354 9.74996 1.354H16.25C22.1325 1.354 24.6458 3.86734 24.6458 9.74984V16.2498C24.6458 22.1323 22.1325 24.6457 16.25 24.6457ZM9.74996 2.979C4.75579 2.979 2.97913 4.75567 2.97913 9.74984V16.2498C2.97913 21.244 4.75579 23.0207 9.74996 23.0207H16.25C21.2441 23.0207 23.0208 21.244 23.0208 16.2498V9.74984C23.0208 4.75567 21.2441 2.979 16.25 2.979H9.74996Z"
+        fill="#525252"
+      />
+      <path
+        d="M13 24.6457C12.5558 24.6457 12.1875 24.2773 12.1875 23.8332V2.1665C12.1875 1.72234 12.5558 1.354 13 1.354C13.4442 1.354 13.8125 1.72234 13.8125 2.1665V23.8332C13.8125 24.2773 13.4442 24.6457 13 24.6457Z"
+        fill="#525252"
+      />
+      <path
+        d="M23.8333 13.8125H2.16663C1.72246 13.8125 1.35413 13.4442 1.35413 13C1.35413 12.5558 1.72246 12.1875 2.16663 12.1875H23.8333C24.2775 12.1875 24.6458 12.5558 24.6458 13C24.6458 13.4442 24.2775 13.8125 23.8333 13.8125Z"
+        fill="#525252"
+      />
+    </svg>
+  );
+}
+export function IconClientCompany() {
+  return (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 20 20"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M10.8332 18.3332H4.1665C2.49984 18.3332 1.6665 17.4998 1.6665 15.8332V9.1665C1.6665 7.49984 2.49984 6.6665 4.1665 6.6665H8.33317V15.8332C8.33317 17.4998 9.1665 18.3332 10.8332 18.3332Z"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M8.42483 3.3335C8.35816 3.5835 8.33317 3.8585 8.33317 4.16683V6.66683H4.1665V5.00016C4.1665 4.0835 4.9165 3.3335 5.83317 3.3335H8.42483Z"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M11.6665 6.6665V10.8332"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M15 6.6665V10.8332"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M14.1665 14.1665H12.4998C12.0415 14.1665 11.6665 14.5415 11.6665 14.9998V18.3332H14.9998V14.9998C14.9998 14.5415 14.6248 14.1665 14.1665 14.1665Z"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M5 10.8335V14.1668"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M8.3335 15.8332V4.1665C8.3335 2.49984 9.16683 1.6665 10.8335 1.6665H15.8335C17.5002 1.6665 18.3335 2.49984 18.3335 4.1665V15.8332C18.3335 17.4998 17.5002 18.3332 15.8335 18.3332H10.8335C9.16683 18.3332 8.3335 17.4998 8.3335 15.8332Z"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+    </svg>
+  );
+}
+export function IconClientEmail() {
+  return (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 20 20"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M14.1665 17.0832H5.83317C3.33317 17.0832 1.6665 15.8332 1.6665 12.9165V7.08317C1.6665 4.1665 3.33317 2.9165 5.83317 2.9165H14.1665C16.6665 2.9165 18.3332 4.1665 18.3332 7.08317V12.9165C18.3332 15.8332 16.6665 17.0832 14.1665 17.0832Z"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M14.1668 7.5L11.5585 9.58333C10.7002 10.2667 9.29183 10.2667 8.43349 9.58333L5.8335 7.5"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+    </svg>
+  );
+}
+export function IconClientLocation() {
+  return (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 20 20"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12.5999 8.5917C12.5999 10.0276 11.4358 11.1917 9.9999 11.1917C8.56396 11.1917 7.3999 10.0276 7.3999 8.5917C7.3999 7.15576 8.56396 5.9917 9.9999 5.9917C11.4358 5.9917 12.5999 7.15576 12.5999 8.5917Z"
+        stroke-width="1.5"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M3.01675 7.07484C4.65842 -0.141827 15.3501 -0.133494 16.9834 7.08317C17.9418 11.3165 15.3084 14.8998 13.0001 17.1165C11.3251 18.7332 8.67508 18.7332 6.99175 17.1165C4.69175 14.8998 2.05842 11.3082 3.01675 7.07484Z"
+        stroke-width="1.5"
+        stroke="#6A6A6A"
+      />
+    </svg>
+  );
+}
+export function IconClientPhone() {
+  return (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 20 20"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M18.3082 15.2748C18.3082 15.5748 18.2415 15.8832 18.0998 16.1832C17.9582 16.4832 17.7748 16.7665 17.5332 17.0332C17.1248 17.4832 16.6748 17.8082 16.1665 18.0165C15.6665 18.2248 15.1248 18.3332 14.5415 18.3332C13.6915 18.3332 12.7832 18.1332 11.8248 17.7248C10.8665 17.3165 9.90817 16.7665 8.95817 16.0748C7.99984 15.3748 7.0915 14.5998 6.22484 13.7415C5.3665 12.8748 4.5915 11.9665 3.89984 11.0165C3.2165 10.0665 2.6665 9.1165 2.2665 8.17484C1.8665 7.22484 1.6665 6.3165 1.6665 5.44984C1.6665 4.88317 1.7665 4.3415 1.9665 3.8415C2.1665 3.33317 2.48317 2.8665 2.92484 2.44984C3.45817 1.92484 4.0415 1.6665 4.65817 1.6665C4.8915 1.6665 5.12484 1.7165 5.33317 1.8165C5.54984 1.9165 5.7415 2.0665 5.8915 2.28317L7.82484 5.00817C7.97484 5.2165 8.08317 5.40817 8.15817 5.5915C8.23317 5.7665 8.27484 5.9415 8.27484 6.09984C8.27484 6.29984 8.2165 6.49984 8.09984 6.6915C7.9915 6.88317 7.83317 7.08317 7.63317 7.28317L6.99984 7.9415C6.90817 8.03317 6.8665 8.1415 6.8665 8.27484C6.8665 8.3415 6.87484 8.39984 6.8915 8.4665C6.9165 8.53317 6.9415 8.58317 6.95817 8.63317C7.10817 8.90817 7.3665 9.2665 7.73317 9.69984C8.10817 10.1332 8.50817 10.5748 8.9415 11.0165C9.3915 11.4582 9.82484 11.8665 10.2665 12.2415C10.6998 12.6082 11.0582 12.8582 11.3415 13.0082C11.3832 13.0248 11.4332 13.0498 11.4915 13.0748C11.5582 13.0998 11.6248 13.1082 11.6998 13.1082C11.8415 13.1082 11.9498 13.0582 12.0415 12.9665L12.6748 12.3415C12.8832 12.1332 13.0832 11.9748 13.2748 11.8748C13.4665 11.7582 13.6582 11.6998 13.8665 11.6998C14.0248 11.6998 14.1915 11.7332 14.3748 11.8082C14.5582 11.8832 14.7498 11.9915 14.9582 12.1332L17.7165 14.0915C17.9332 14.2415 18.0832 14.4165 18.1748 14.6248C18.2582 14.8332 18.3082 15.0415 18.3082 15.2748Z"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke="#6A6A6A"
+      />
+    </svg>
+  );
+}
+export function IconClientPltform() {
+  return (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 20 20"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M5.3665 1.6665H14.6248C17.5915 1.6665 18.3332 2.40817 18.3332 5.3665V10.6415C18.3332 13.6082 17.5915 14.3415 14.6332 14.3415H5.3665C2.40817 14.3498 1.6665 13.6082 1.6665 10.6498V5.3665C1.6665 2.40817 2.40817 1.6665 5.3665 1.6665Z"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M10 14.3501V18.3334"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M1.6665 10.8335H18.3332"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M6.25 18.3335H13.75"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+    </svg>
+  );
+}
+export function Iconshow() {
+  return (
+    <svg
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <rect width="24" height="24" rx="6" fill="#F3F3F3" />
+      <path
+        d="M14.6849 11.9999C14.6849 13.4849 13.4849 14.6849 11.9999 14.6849C10.5149 14.6849 9.31494 13.4849 9.31494 11.9999C9.31494 10.5149 10.5149 9.31494 11.9999 9.31494C13.4849 9.31494 14.6849 10.5149 14.6849 11.9999Z"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M11.9999 18.2025C14.6474 18.2025 17.1149 16.6425 18.8324 13.9425C19.5074 12.885 19.5074 11.1075 18.8324 10.05C17.1149 7.35004 14.6474 5.79004 11.9999 5.79004C9.35238 5.79004 6.88488 7.35004 5.16738 10.05C4.49238 11.1075 4.49238 12.885 5.16738 13.9425C6.88488 16.6425 9.35238 18.2025 11.9999 18.2025Z"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+    </svg>
+  );
+}
+export function ProjectName() {
+  return (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 20 20"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      
+      <path
+        d="M10.3083 7.3999H14.6833"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M5.31668 7.3999L5.94168 8.0249L7.81668 6.1499"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M10.3083 13.2334H14.6833"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M5.31668 13.2334L5.94168 13.8584L7.81668 11.9834"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M7.49999 18.3332H12.5C16.6667 18.3332 18.3333 16.6665 18.3333 12.4998V7.49984C18.3333 3.33317 16.6667 1.6665 12.5 1.6665H7.49999C3.33332 1.6665 1.66666 3.33317 1.66666 7.49984V12.4998C1.66666 16.6665 3.33332 18.3332 7.49999 18.3332Z"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+    </svg>
+  );
+}
+export function IconselectDay() {
+  return (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 20 20"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M6.66666 1.6665V4.1665"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M13.3333 1.6665V4.1665"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M2.91666 7.5752H17.0833"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M17.5 7.08317V14.1665C17.5 16.6665 16.25 18.3332 13.3333 18.3332H6.66667C3.75 18.3332 2.5 16.6665 2.5 14.1665V7.08317C2.5 4.58317 3.75 2.9165 6.66667 2.9165H13.3333C16.25 2.9165 17.5 4.58317 17.5 7.08317Z"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M13.0789 11.4167H13.0864"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M13.0789 13.9167H13.0864"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M9.99623 11.4167H10.0037"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M9.99623 13.9167H10.0037"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M6.91194 11.4167H6.91942"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M6.91194 13.9167H6.91942"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+    </svg>
+  );
+}
+export function IconSelectDays() {
+  return (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 20 20"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M6.66666 1.6665V4.1665"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M13.3333 1.6665V4.1665"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M2.91666 7.5752H17.0833"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M17.5 7.08317V14.1665C17.5 16.6665 16.25 18.3332 13.3333 18.3332H6.66667C3.75 18.3332 2.5 16.6665 2.5 14.1665V7.08317C2.5 4.58317 3.75 2.9165 6.66667 2.9165H13.3333C16.25 2.9165 17.5 4.58317 17.5 7.08317Z"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M13.0789 11.4167H13.0864"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M13.0789 13.9167H13.0864"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M9.99623 11.4167H10.0037"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M9.99623 13.9167H10.0037"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M6.91194 11.4167H6.91942"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M6.91194 13.9167H6.91942"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+    </svg>
+  );
+}
+export function IconSelectprice() {
+  return (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 20 20"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M14.1667 17.0832H5.83332C3.33332 17.0832 1.66666 15.8332 1.66666 12.9165V7.08317C1.66666 4.1665 3.33332 2.9165 5.83332 2.9165H14.1667C16.6667 2.9165 18.3333 4.1665 18.3333 7.08317V12.9165C18.3333 15.8332 16.6667 17.0832 14.1667 17.0832Z"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M12.5 10C12.5 11.3807 11.3807 12.5 10 12.5C8.61929 12.5 7.5 11.3807 7.5 10C7.5 8.61929 8.61929 7.5 10 7.5C11.3807 7.5 12.5 8.61929 12.5 10Z"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M4.58334 7.9165V12.0832"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+      <path
+        d="M15.4167 7.9165V12.0832"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke="#6A6A6A"
+      />
+    </svg>
+  );
+}
+export function IconUploadDucument() {
+  return (
+    <svg
+      width="40"
+      height="40"
+      viewBox="0 0 40 40"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <circle opacity="0.1" cx="20" cy="20" r="20" fill="#4165B7" />
+      <g clip-path="url(#clip0_12137_19457)">
+        <path
+          d="M27.5 22.9995V26.7495C27.5 26.9484 27.421 27.1392 27.2803 27.2798C27.1397 27.4205 26.9489 27.4995 26.75 27.4995H13.25C13.0511 27.4995 12.8603 27.4205 12.7197 27.2798C12.579 27.1392 12.5 26.9484 12.5 26.7495V22.9995H11V26.7495C11 27.3462 11.2371 27.9185 11.659 28.3405C12.081 28.7624 12.6533 28.9995 13.25 28.9995H26.75C27.3467 28.9995 27.919 28.7624 28.341 28.3405C28.7629 27.9185 29 27.3462 29 26.7495V22.9995H27.5Z"
+          fill="#4165B7"
+        />
+        <path
+          d="M19.9752 10.9995C19.6799 10.9987 19.3872 11.0562 19.1141 11.1687C18.841 11.2812 18.5928 11.4464 18.3837 11.655L15.4445 14.5943L16.505 15.6548L19.2305 12.93L19.25 25.2495H20.75L20.7305 12.9405L23.4447 15.6548L24.5052 14.5943L21.566 11.655C21.357 11.4465 21.1089 11.2812 20.8359 11.1687C20.5629 11.0562 20.2705 10.9987 19.9752 10.9995V10.9995Z"
+          fill="#4165B7"
+        />
+      </g>
+      <defs>
+        <clipPath id="clip0_12137_19457">
+          <rect
+            width="18"
+            height="18"
+            fill="white"
+            transform="translate(11 11)"
+          />
+        </clipPath>
+      </defs>
+    </svg>
+  );
+}
