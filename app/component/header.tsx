@@ -15,13 +15,13 @@ export default function Header() {
       <div className="flex">
         <Image
           src="/images/icon-Notification.svg"
-          alt="dd"
+          alt=""
           width={40}
           height={40}
         />
         <Image
-          src="/images/header-Profile.png"
-          alt="dd"
+          src="/images/headerProfile.png"
+          alt=""
           width={80}
           height={80}
         />
