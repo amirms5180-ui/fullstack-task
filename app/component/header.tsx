@@ -20,7 +20,7 @@ export default function Header() {
           height={40}
         />
         <Image
-          src="/images/headerProfile.png"
+          src="/images/header-Profile.png"
           alt=""
           width={80}
           height={80}

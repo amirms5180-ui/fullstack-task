@@ -96,7 +96,7 @@ export default function Clientpage() {
               type="button"
               aria-label="List view"
               onClick={() => setView("list")}
-              className={view === "list" ? "text-primary-05" : "text-black-06 cursor "}
+              className={view === "list" ? "text-primary-05 cursor-pointer" : "text-black-06 cursor cursor-pointer"}
             >
               {view === "list" ? <IconListActive /> : <IconListInactive />}
             </button>
@@ -107,7 +107,7 @@ export default function Clientpage() {
               type="button"
               aria-label="Grid view"
               onClick={() => setView("grid")}
-              className={view === "grid" ? "text-primary-05" : "text-black-06"}
+              className={view === "grid" ? "text-primary-05 cursor-pointer" : "text-black-06 cursor-pointer"}
             >
               {view === "grid" ? <IconGridActive /> : <IconGridInactive />}
             </button>

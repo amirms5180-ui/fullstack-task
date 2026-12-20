@@ -278,6 +278,7 @@ export function Icontask() {
       height="24"
       viewBox="0 0 24 24"
       fill="none"
+      
       xmlns="http://www.w3.org/2000/svg"
     >
       <use href="#stroke0_12137_18465" fill="#4165B7" />
