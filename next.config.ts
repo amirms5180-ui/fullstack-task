@@ -1,13 +1,17 @@
 import type { NextConfig } from "next";
 
-const isProd = process.env.NODE_ENV === "production";
-
 const nextConfig: NextConfig = {
   output: "export",
 
+  basePath: "/fullstack-task",
+
+  assetPrefix: "/fullstack-task",
+
+  trailingSlash: true,
+
   images: {
-  unoptimized: true,
-},
+    unoptimized: true,
+  },
 
   experimental: {
     agentFeedback: true,
