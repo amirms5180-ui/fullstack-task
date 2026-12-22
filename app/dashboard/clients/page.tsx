@@ -59,7 +59,7 @@ export default function Clientpage() {
         <div className="flex gap-4">
           <div className="border-black-10 bg-black-12 shadow-drop-2 focus-within:border-primary-05 flex w-75 items-center gap-2 rounded-xl border px-3">
             <Image
-              src="/images/icon-search.svg"
+              src="/fullstack-task/images/icon-search.svg"
               alt=""
               width={20}
               height={20}

@@ -15,14 +15,14 @@ export default function Header() {
       <div className="flex">
         <button className="cursor-pointer">
         <Image
-          src="/images/icon-Notification.svg"
+          src="/fullstack-task/images/icon-Notification.svg"
           alt=""
           width={40}
           height={40}
         />
         </button>
         <Image
-          src="/images/header-Profile.png"
+          src="/fullstack-task/images/header-Profile.png"
           alt=""
           width={80}
           height={80}
