@@ -126,7 +126,7 @@ export default function Clientpage() {
       {clients.length === 0 ? (
         <div className="flex flex-1 flex-col items-center justify-center gap-8 rounded-2xl bg-white">
           <Image
-            src="/images/icon-client-empypage.svg"
+            src="/fullstack-task/images/icon-client-empypage.svg"
             alt=""
             width={140}
             height={140}
