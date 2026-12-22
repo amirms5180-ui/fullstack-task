@@ -29,37 +29,37 @@ export function IconProject() {
     >
       <path
         d="M12.37 8.88H17.62"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="currentColor"
       />
       <path
         d="M6.38 8.88L7.13 9.63L9.38 7.38"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="currentColor"
       />
       <path
         d="M12.37 15.88H17.62"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="currentColor"
       />
       <path
         d="M6.38 15.88L7.13 16.63L9.38 14.38"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="currentColor"
       />
       <path
         d="M9 22H15C20 22 22 20 22 15V9C22 4 20 2 15 2H9C4 2 2 4 2 9V15C2 20 4 22 9 22Z"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="currentColor"
       />
     </svg>
@@ -79,7 +79,7 @@ export function IconClient() {
       </mask>
       <path
         d="M12 12.75C8.83 12.75 6.25 10.17 6.25 7C6.25 3.83 8.83 1.25 12 1.25C15.17 1.25 17.75 3.83 17.75 7C17.75 10.17 15.17 12.75 12 12.75ZM12 2.75C9.66 2.75 7.75 4.66 7.75 7C7.75 9.34 9.66 11.25 12 11.25C14.34 11.25 16.25 9.34 16.25 7C16.25 4.66 14.34 2.75 12 2.75Z"
-        stroke-width="2"
+        strokeWidth="2"
         stroke="currentColor"
         mask="url(#stroke0_14008_220)"
       />
@@ -88,7 +88,7 @@ export function IconClient() {
       </mask>
       <path
         d="M20.5901 22.75C20.1801 22.75 19.8401 22.41 19.8401 22C19.8401 18.55 16.3202 15.75 12.0002 15.75C7.68015 15.75 4.16016 18.55 4.16016 22C4.16016 22.41 3.82016 22.75 3.41016 22.75C3.00016 22.75 2.66016 22.41 2.66016 22C2.66016 17.73 6.85015 14.25 12.0002 14.25C17.1502 14.25 21.3401 17.73 21.3401 22C21.3401 22.41 21.0001 22.75 20.5901 22.75Z"
-        stroke-width="2"
+        strokeWidth="2"
         stroke="currentColor"
         mask="url(#stroke1_14008_220)"
       />
@@ -109,7 +109,7 @@ export function IconLead() {
       </mask>
       <path
         d="M16 22.75H8C4.35 22.75 2.25 20.65 2.25 17V7C2.25 3.35 4.35 1.25 8 1.25H16C19.65 1.25 21.75 3.35 21.75 7V17C21.75 20.65 19.65 22.75 16 22.75ZM8 2.75C5.14 2.75 3.75 4.14 3.75 7V17C3.75 19.86 5.14 21.25 8 21.25H16C18.86 21.25 20.25 19.86 20.25 17V7C20.25 4.14 18.86 2.75 16 2.75H8Z"
-        stroke-width="2"
+        strokeWidth="2"
         stroke="currentColor"
         mask="url(#stroke0_14008_246)"
       />
@@ -118,7 +118,7 @@ export function IconLead() {
       </mask>
       <path
         d="M18.5 9.25H16.5C14.98 9.25 13.75 8.02 13.75 6.5V4.5C13.75 4.09 14.09 3.75 14.5 3.75C14.91 3.75 15.25 4.09 15.25 4.5V6.5C15.25 7.19 15.81 7.75 16.5 7.75H18.5C18.91 7.75 19.25 8.09 19.25 8.5C19.25 8.91 18.91 9.25 18.5 9.25Z"
-        stroke-width="2"
+        strokeWidth="2"
         stroke="currentColor"
         mask="url(#stroke1_14008_246)"
       />
@@ -127,7 +127,7 @@ export function IconLead() {
       </mask>
       <path
         d="M12 13.75H8C7.59 13.75 7.25 13.41 7.25 13C7.25 12.59 7.59 12.25 8 12.25H12C12.41 12.25 12.75 12.59 12.75 13C12.75 13.41 12.41 13.75 12 13.75Z"
-        stroke-width="2"
+        strokeWidth="2"
         stroke="currentColor"
         mask="url(#stroke2_14008_246)"
       />
@@ -136,7 +136,7 @@ export function IconLead() {
       </mask>
       <path
         d="M16 17.75H8C7.59 17.75 7.25 17.41 7.25 17C7.25 16.59 7.59 16.25 8 16.25H16C16.41 16.25 16.75 16.59 16.75 17C16.75 17.41 16.41 17.75 16 17.75Z"
-        stroke-width="2"
+        strokeWidth="2"
         stroke="currentColor"
         mask="url(#stroke3_14008_246)"
       />
@@ -157,7 +157,7 @@ export function IconInbox() {
       </mask>
       <path
         d="M12 22.81C11.31 22.81 10.66 22.46 10.2 21.85L8.7 19.85C8.67 19.81 8.55 19.76 8.5 19.75H8C3.83 19.75 1.25 18.62 1.25 13V8C1.25 3.58 3.58 1.25 8 1.25H16C20.42 1.25 22.75 3.58 22.75 8V13C22.75 17.42 20.42 19.75 16 19.75H15.5C15.42 19.75 15.35 19.79 15.3 19.85L13.8 21.85C13.34 22.46 12.69 22.81 12 22.81ZM8 2.75C4.42 2.75 2.75 4.42 2.75 8V13C2.75 17.52 4.3 18.25 8 18.25H8.5C9.01 18.25 9.59 18.54 9.9 18.95L11.4 20.95C11.75 21.41 12.25 21.41 12.6 20.95L14.1 18.95C14.43 18.51 14.95 18.25 15.5 18.25H16C19.58 18.25 21.25 16.58 21.25 13V8C21.25 4.42 19.58 2.75 16 2.75H8Z"
-        stroke-width="2"
+        strokeWidth="2"
         stroke="currentColor"
         mask="url(#stroke0_14008_273)"
       />
@@ -166,7 +166,7 @@ export function IconInbox() {
       </mask>
       <path
         d="M12 12C11.44 12 11 11.55 11 11C11 10.45 11.45 10 12 10C12.55 10 13 10.45 13 11C13 11.55 12.56 12 12 12Z"
-        stroke-width="2"
+        strokeWidth="2"
         stroke="currentColor"
         mask="url(#stroke1_14008_273)"
       />
@@ -175,7 +175,7 @@ export function IconInbox() {
       </mask>
       <path
         d="M16 12C15.44 12 15 11.55 15 11C15 10.45 15.45 10 16 10C16.55 10 17 10.45 17 11C17 11.55 16.56 12 16 12Z"
-        stroke-width="2"
+        strokeWidth="2"
         stroke="currentColor"
         mask="url(#stroke2_14008_273)"
       />
@@ -184,7 +184,7 @@ export function IconInbox() {
       </mask>
       <path
         d="M8 12C7.44 12 7 11.55 7 11C7 10.45 7.45 10 8 10C8.55 10 9 10.45 9 11C9 11.55 8.56 12 8 12Z"
-        stroke-width="2"
+        strokeWidth="2"
         stroke="currentColor"
         mask="url(#stroke3_14008_273)"
       />
@@ -202,16 +202,16 @@ export function IconAnalytics() {
     >
       <path
         d="M18.32 12C20.92 12 22 11 21.04 7.72C20.39 5.51 18.49 3.61 16.28 2.96C13 2 12 3.08 12 5.68V8.56C12 11 13 12 15 12H18.32Z"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="currentColor"
       />
       <path
         d="M20 14.7C19.07 19.33 14.63 22.69 9.58 21.87C5.79 21.26 2.74 18.21 2.12 14.42C1.31 9.39001 4.65 4.95001 9.26 4.01001"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="currentColor"
       />
     </svg>
@@ -231,7 +231,7 @@ export function IconSetting() {
       </mask>
       <path
         d="M12 15.75C9.93 15.75 8.25 14.07 8.25 12C8.25 9.93 9.93 8.25 12 8.25C14.07 8.25 15.75 9.93 15.75 12C15.75 14.07 14.07 15.75 12 15.75ZM12 9.75C10.76 9.75 9.75 10.76 9.75 12C9.75 13.24 10.76 14.25 12 14.25C13.24 14.25 14.25 13.24 14.25 12C14.25 10.76 13.24 9.75 12 9.75Z"
-        stroke-width="2"
+        strokeWidth="2"
         stroke="currentColor"
         mask="url(#stroke0_14008_322)"
       />
@@ -240,7 +240,7 @@ export function IconSetting() {
       </mask>
       <path
         d="M15.21 22.19C15 22.19 14.79 22.16 14.58 22.11C13.96 21.94 13.44 21.55 13.11 21L12.99 20.8C12.4 19.78 11.59 19.78 11 20.8L10.89 20.99C10.56 21.55 10.04 21.95 9.42 22.11C8.79 22.28 8.14 22.19 7.59 21.86L5.87 20.87C5.26 20.52 4.82 19.95 4.63 19.26C4.45 18.57 4.54 17.86 4.89 17.25C5.18 16.74 5.26 16.28 5.09 15.99C4.92 15.7 4.49 15.53 3.9 15.53C2.44 15.53 1.25 14.34 1.25 12.88V11.12C1.25 9.66001 2.44 8.47001 3.9 8.47001C4.49 8.47001 4.92 8.30001 5.09 8.01001C5.26 7.72001 5.19 7.26001 4.89 6.75001C4.54 6.14001 4.45 5.42001 4.63 4.74001C4.81 4.05001 5.25 3.48001 5.87 3.13001L7.6 2.14001C8.73 1.47001 10.22 1.86001 10.9 3.01001L11.02 3.21001C11.61 4.23001 12.42 4.23001 13.01 3.21001L13.12 3.02001C13.8 1.86001 15.29 1.47001 16.43 2.15001L18.15 3.14001C18.76 3.49001 19.2 4.06001 19.39 4.75001C19.57 5.44001 19.48 6.15001 19.13 6.76001C18.84 7.27001 18.76 7.73001 18.93 8.02001C19.1 8.31001 19.53 8.48001 20.12 8.48001C21.58 8.48001 22.77 9.67001 22.77 11.13V12.89C22.77 14.35 21.58 15.54 20.12 15.54C19.53 15.54 19.1 15.71 18.93 16C18.76 16.29 18.83 16.75 19.13 17.26C19.48 17.87 19.58 18.59 19.39 19.27C19.21 19.96 18.77 20.53 18.15 20.88L16.42 21.87C16.04 22.08 15.63 22.19 15.21 22.19ZM12 18.49C12.89 18.49 13.72 19.05 14.29 20.04L14.4 20.23C14.52 20.44 14.72 20.59 14.96 20.65C15.2 20.71 15.44 20.68 15.64 20.56L17.37 19.56C17.63 19.41 17.83 19.16 17.91 18.86C17.99 18.56 17.95 18.25 17.8 17.99C17.23 17.01 17.16 16 17.6 15.23C18.04 14.46 18.95 14.02 20.09 14.02C20.73 14.02 21.24 13.51 21.24 12.87V11.11C21.24 10.48 20.73 9.96001 20.09 9.96001C18.95 9.96001 18.04 9.52001 17.6 8.75001C17.16 7.98001 17.23 6.97001 17.8 5.99001C17.95 5.73001 17.99 5.42001 17.91 5.12001C17.83 4.82001 17.64 4.58001 17.38 4.42001L15.65 3.43001C15.22 3.17001 14.65 3.32001 14.39 3.76001L14.28 3.95001C13.71 4.94001 12.88 5.50001 11.99 5.50001C11.1 5.50001 10.27 4.94001 9.7 3.95001L9.59 3.75001C9.34 3.33001 8.78 3.18001 8.35 3.43001L6.62 4.43001C6.36 4.58001 6.16 4.83001 6.08 5.13001C6 5.43001 6.04 5.74001 6.19 6.00001C6.76 6.98001 6.83 7.99001 6.39 8.76001C5.95 9.53001 5.04 9.97001 3.9 9.97001C3.26 9.97001 2.75 10.48 2.75 11.12V12.88C2.75 13.51 3.26 14.03 3.9 14.03C5.04 14.03 5.95 14.47 6.39 15.24C6.83 16.01 6.76 17.02 6.19 18C6.04 18.26 6 18.57 6.08 18.87C6.16 19.17 6.35 19.41 6.61 19.57L8.34 20.56C8.55 20.69 8.8 20.72 9.03 20.66C9.27 20.6 9.47 20.44 9.6 20.23L9.71 20.04C10.28 19.06 11.11 18.49 12 18.49Z"
-        stroke-width="2"
+        strokeWidth="2"
         stroke="currentColor"
         mask="url(#stroke1_14008_322)"
       />
@@ -287,7 +287,7 @@ export function Icontask() {
       </mask>
       <path
         d="M16.19 2H7.81C4.17 2 2 4.17 2 7.81V16.19C2 19.83 4.17 22 7.81 22H16.19C19.83 22 22 19.83 22 16.19V7.81C22 4.17 19.83 2 16.19 2ZM9.97 14.9L7.72 17.15C7.57 17.3 7.38 17.37 7.19 17.37C7 17.37 6.8 17.3 6.66 17.15L5.91 16.4C5.61 16.11 5.61 15.63 5.91 15.34C6.2 15.05 6.67 15.05 6.97 15.34L7.19 15.56L8.91 13.84C9.2 13.55 9.67 13.55 9.97 13.84C10.26 14.13 10.26 14.61 9.97 14.9ZM9.97 7.9L7.72 10.15C7.57 10.3 7.38 10.37 7.19 10.37C7 10.37 6.8 10.3 6.66 10.15L5.91 9.4C5.61 9.11 5.61 8.63 5.91 8.34C6.2 8.05 6.67 8.05 6.97 8.34L7.19 8.56L8.91 6.84C9.2 6.55 9.67 6.55 9.97 6.84C10.26 7.13 10.26 7.61 9.97 7.9ZM17.56 16.62H12.31C11.9 16.62 11.56 16.28 11.56 15.87C11.56 15.46 11.9 15.12 12.31 15.12H17.56C17.98 15.12 18.31 15.46 18.31 15.87C18.31 16.28 17.98 16.62 17.56 16.62ZM17.56 9.62H12.31C11.9 9.62 11.56 9.28 11.56 8.87C11.56 8.46 11.9 8.12 12.31 8.12H17.56C17.98 8.12 18.31 8.46 18.31 8.87C18.31 9.28 17.98 9.62 17.56 9.62Z"
-        stroke-width="2"
+        strokeWidth="2"
         stroke="#4165B7"
         mask="url(#stroke1_12137_18465)"
       />
@@ -312,10 +312,10 @@ export function Edit() {
       <rect width="24" height="24" rx="6" fill="none" />
       <path
         d="M12.9479 7.07931L6.79044 13.5968C6.55794 13.8443 6.33294 14.3318 6.28794 14.6693L6.01044 17.0993C5.91294 17.9768 6.54294 18.5768 7.41294 18.4268L9.82794 18.0143C10.1654 17.9543 10.6379 17.7068 10.8704 17.4518L17.0279 10.9343C18.0929 9.80931 18.5729 8.52681 16.9154 6.95931C15.2654 5.40681 14.0129 5.95431 12.9479 7.07931Z"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="currentColor"
       />
       <path
@@ -324,10 +324,10 @@ export function Edit() {
       />
       <path
         d="M12.668 7.5376C12.9905 9.6076 14.6705 11.1901 16.7555 11.4001"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="currentColor"
       />
     </svg>
@@ -345,37 +345,37 @@ export function Trash() {
       <rect width="24" height="24" rx="6" fill="none" />
       <path
         d="M18.75 7.48486C16.2525 7.23736 13.74 7.10986 11.235 7.10986C9.75 7.10986 8.265 7.18486 6.78 7.33486L5.25 7.48486"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="currentColor"
       />
       <path
         d="M9.375 6.7275L9.54 5.745C9.66 5.0325 9.75 4.5 11.0175 4.5H12.9825C14.25 4.5 14.3475 5.0625 14.46 5.7525L14.625 6.7275"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="currentColor"
       />
       <path
         d="M17.1375 9.85498L16.65 17.4075C16.5675 18.585 16.5 19.5 14.4075 19.5H9.59255C7.50005 19.5 7.43255 18.585 7.35005 17.4075L6.86255 9.85498"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="currentColor"
       />
       <path
         d="M10.7476 15.375H13.2451"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="currentColor"
       />
       <path
         d="M10.125 12.375H13.875"
-        stroke-width="1.5"
+        strokeWidth="1.5"
         strokeLinecap="round"
-        stroke-linejoin="round"
+        strokeLinejoin="round"
         stroke="currentColor"
       />
     </svg>
@@ -396,7 +396,7 @@ export function IconListActive() {
       </mask>
       <path
         d="M16.19 2H7.81C4.17 2 2 4.17 2 7.81V16.19C2 19.83 4.17 22 7.81 22H16.19C19.83 22 22 19.83 22 16.19V7.81C22 4.17 19.83 2 16.19 2ZM9.97 14.9L7.72 17.15C7.57 17.3 7.38 17.37 7.19 17.37C7 17.37 6.8 17.3 6.66 17.15L5.91 16.4C5.61 16.11 5.61 15.63 5.91 15.34C6.2 15.05 6.67 15.05 6.97 15.34L7.19 15.56L8.91 13.84C9.2 13.55 9.67 13.55 9.97 13.84C10.26 14.13 10.26 14.61 9.97 14.9ZM9.97 7.9L7.72 10.15C7.57 10.3 7.38 10.37 7.19 10.37C7 10.37 6.8 10.3 6.66 10.15L5.91 9.4C5.61 9.11 5.61 8.63 5.91 8.34C6.2 8.05 6.67 8.05 6.97 8.34L7.19 8.56L8.91 6.84C9.2 6.55 9.67 6.55 9.97 6.84C10.26 7.13 10.26 7.61 9.97 7.9ZM17.56 16.62H12.31C11.9 16.62 11.56 16.28 11.56 15.87C11.56 15.46 11.9 15.12 12.31 15.12H17.56C17.98 15.12 18.31 15.46 18.31 15.87C18.31 16.28 17.98 16.62 17.56 16.62ZM17.56 9.62H12.31C11.9 9.62 11.56 9.28 11.56 8.87C11.56 8.46 11.9 8.12 12.31 8.12H17.56C17.98 8.12 18.31 8.46 18.31 8.87C18.31 9.28 17.98 9.62 17.56 9.62Z"
-        stroke-width="2"
+        strokeWidth="2"
         stroke="#4165B7"
         mask="url(#stroke1_12137_18465)"
       />
@@ -420,37 +420,37 @@ export function IconListInactive() {
     >
       <path
         d="M12.3701 8.87988H17.6201"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#525252"
       />
       <path
         d="M6.37988 8.87988L7.12988 9.62988L9.37988 7.37988"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#525252"
       />
       <path
         d="M12.3701 15.8799H17.6201"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#525252"
       />
       <path
         d="M6.37988 15.8799L7.12988 16.6299L9.37988 14.3799"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#525252"
       />
       <path
         d="M9 22H15C20 22 22 20 22 15V9C22 4 20 2 15 2H9C4 2 2 4 2 9V15C2 20 4 22 9 22Z"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#525252"
       />
     </svg>
@@ -520,58 +520,58 @@ export function IconClientCompany() {
     >
       <path
         d="M10.8332 18.3332H4.1665C2.49984 18.3332 1.6665 17.4998 1.6665 15.8332V9.1665C1.6665 7.49984 2.49984 6.6665 4.1665 6.6665H8.33317V15.8332C8.33317 17.4998 9.1665 18.3332 10.8332 18.3332Z"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M8.42483 3.3335C8.35816 3.5835 8.33317 3.8585 8.33317 4.16683V6.66683H4.1665V5.00016C4.1665 4.0835 4.9165 3.3335 5.83317 3.3335H8.42483Z"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M11.6665 6.6665V10.8332"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M15 6.6665V10.8332"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M14.1665 14.1665H12.4998C12.0415 14.1665 11.6665 14.5415 11.6665 14.9998V18.3332H14.9998V14.9998C14.9998 14.5415 14.6248 14.1665 14.1665 14.1665Z"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M5 10.8335V14.1668"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M8.3335 15.8332V4.1665C8.3335 2.49984 9.16683 1.6665 10.8335 1.6665H15.8335C17.5002 1.6665 18.3335 2.49984 18.3335 4.1665V15.8332C18.3335 17.4998 17.5002 18.3332 15.8335 18.3332H10.8335C9.16683 18.3332 8.3335 17.4998 8.3335 15.8332Z"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
     </svg>
@@ -588,18 +588,18 @@ export function IconClientEmail() {
     >
       <path
         d="M14.1665 17.0832H5.83317C3.33317 17.0832 1.6665 15.8332 1.6665 12.9165V7.08317C1.6665 4.1665 3.33317 2.9165 5.83317 2.9165H14.1665C16.6665 2.9165 18.3332 4.1665 18.3332 7.08317V12.9165C18.3332 15.8332 16.6665 17.0832 14.1665 17.0832Z"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M14.1668 7.5L11.5585 9.58333C10.7002 10.2667 9.29183 10.2667 8.43349 9.58333L5.8335 7.5"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
     </svg>
@@ -616,12 +616,12 @@ export function IconClientLocation() {
     >
       <path
         d="M12.5999 8.5917C12.5999 10.0276 11.4358 11.1917 9.9999 11.1917C8.56396 11.1917 7.3999 10.0276 7.3999 8.5917C7.3999 7.15576 8.56396 5.9917 9.9999 5.9917C11.4358 5.9917 12.5999 7.15576 12.5999 8.5917Z"
-        stroke-width="1.5"
+        strokeWidth="1.5"
         stroke="#6A6A6A"
       />
       <path
         d="M3.01675 7.07484C4.65842 -0.141827 15.3501 -0.133494 16.9834 7.08317C17.9418 11.3165 15.3084 14.8998 13.0001 17.1165C11.3251 18.7332 8.67508 18.7332 6.99175 17.1165C4.69175 14.8998 2.05842 11.3082 3.01675 7.07484Z"
-        stroke-width="1.5"
+        strokeWidth="1.5"
         stroke="#6A6A6A"
       />
     </svg>
@@ -638,8 +638,8 @@ export function IconClientPhone() {
     >
       <path
         d="M18.3082 15.2748C18.3082 15.5748 18.2415 15.8832 18.0998 16.1832C17.9582 16.4832 17.7748 16.7665 17.5332 17.0332C17.1248 17.4832 16.6748 17.8082 16.1665 18.0165C15.6665 18.2248 15.1248 18.3332 14.5415 18.3332C13.6915 18.3332 12.7832 18.1332 11.8248 17.7248C10.8665 17.3165 9.90817 16.7665 8.95817 16.0748C7.99984 15.3748 7.0915 14.5998 6.22484 13.7415C5.3665 12.8748 4.5915 11.9665 3.89984 11.0165C3.2165 10.0665 2.6665 9.1165 2.2665 8.17484C1.8665 7.22484 1.6665 6.3165 1.6665 5.44984C1.6665 4.88317 1.7665 4.3415 1.9665 3.8415C2.1665 3.33317 2.48317 2.8665 2.92484 2.44984C3.45817 1.92484 4.0415 1.6665 4.65817 1.6665C4.8915 1.6665 5.12484 1.7165 5.33317 1.8165C5.54984 1.9165 5.7415 2.0665 5.8915 2.28317L7.82484 5.00817C7.97484 5.2165 8.08317 5.40817 8.15817 5.5915C8.23317 5.7665 8.27484 5.9415 8.27484 6.09984C8.27484 6.29984 8.2165 6.49984 8.09984 6.6915C7.9915 6.88317 7.83317 7.08317 7.63317 7.28317L6.99984 7.9415C6.90817 8.03317 6.8665 8.1415 6.8665 8.27484C6.8665 8.3415 6.87484 8.39984 6.8915 8.4665C6.9165 8.53317 6.9415 8.58317 6.95817 8.63317C7.10817 8.90817 7.3665 9.2665 7.73317 9.69984C8.10817 10.1332 8.50817 10.5748 8.9415 11.0165C9.3915 11.4582 9.82484 11.8665 10.2665 12.2415C10.6998 12.6082 11.0582 12.8582 11.3415 13.0082C11.3832 13.0248 11.4332 13.0498 11.4915 13.0748C11.5582 13.0998 11.6248 13.1082 11.6998 13.1082C11.8415 13.1082 11.9498 13.0582 12.0415 12.9665L12.6748 12.3415C12.8832 12.1332 13.0832 11.9748 13.2748 11.8748C13.4665 11.7582 13.6582 11.6998 13.8665 11.6998C14.0248 11.6998 14.1915 11.7332 14.3748 11.8082C14.5582 11.8832 14.7498 11.9915 14.9582 12.1332L17.7165 14.0915C17.9332 14.2415 18.0832 14.4165 18.1748 14.6248C18.2582 14.8332 18.3082 15.0415 18.3082 15.2748Z"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
         stroke="#6A6A6A"
       />
     </svg>
@@ -656,30 +656,30 @@ export function IconClientPltform() {
     >
       <path
         d="M5.3665 1.6665H14.6248C17.5915 1.6665 18.3332 2.40817 18.3332 5.3665V10.6415C18.3332 13.6082 17.5915 14.3415 14.6332 14.3415H5.3665C2.40817 14.3498 1.6665 13.6082 1.6665 10.6498V5.3665C1.6665 2.40817 2.40817 1.6665 5.3665 1.6665Z"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M10 14.3501V18.3334"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M1.6665 10.8335H18.3332"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M6.25 18.3335H13.75"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
     </svg>
@@ -697,16 +697,16 @@ export function Iconshow() {
       <rect width="24" height="24" rx="6" fill="#F3F3F3" />
       <path
         d="M14.6849 11.9999C14.6849 13.4849 13.4849 14.6849 11.9999 14.6849C10.5149 14.6849 9.31494 13.4849 9.31494 11.9999C9.31494 10.5149 10.5149 9.31494 11.9999 9.31494C13.4849 9.31494 14.6849 10.5149 14.6849 11.9999Z"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M11.9999 18.2025C14.6474 18.2025 17.1149 16.6425 18.8324 13.9425C19.5074 12.885 19.5074 11.1075 18.8324 10.05C17.1149 7.35004 14.6474 5.79004 11.9999 5.79004C9.35238 5.79004 6.88488 7.35004 5.16738 10.05C4.49238 11.1075 4.49238 12.885 5.16738 13.9425C6.88488 16.6425 9.35238 18.2025 11.9999 18.2025Z"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
     </svg>
@@ -724,37 +724,37 @@ export function ProjectName() {
       
       <path
         d="M10.3083 7.3999H14.6833"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M5.31668 7.3999L5.94168 8.0249L7.81668 6.1499"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M10.3083 13.2334H14.6833"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M5.31668 13.2334L5.94168 13.8584L7.81668 11.9834"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M7.49999 18.3332H12.5C16.6667 18.3332 18.3333 16.6665 18.3333 12.4998V7.49984C18.3333 3.33317 16.6667 1.6665 12.5 1.6665H7.49999C3.33332 1.6665 1.66666 3.33317 1.66666 7.49984V12.4998C1.66666 16.6665 3.33332 18.3332 7.49999 18.3332Z"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
     </svg>
@@ -771,76 +771,76 @@ export function IconselectDay() {
     >
       <path
         d="M6.66666 1.6665V4.1665"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M13.3333 1.6665V4.1665"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M2.91666 7.5752H17.0833"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M17.5 7.08317V14.1665C17.5 16.6665 16.25 18.3332 13.3333 18.3332H6.66667C3.75 18.3332 2.5 16.6665 2.5 14.1665V7.08317C2.5 4.58317 3.75 2.9165 6.66667 2.9165H13.3333C16.25 2.9165 17.5 4.58317 17.5 7.08317Z"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M13.0789 11.4167H13.0864"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M13.0789 13.9167H13.0864"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M9.99623 11.4167H10.0037"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M9.99623 13.9167H10.0037"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M6.91194 11.4167H6.91942"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M6.91194 13.9167H6.91942"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
     </svg>
@@ -857,76 +857,76 @@ export function IconSelectDays() {
     >
       <path
         d="M6.66666 1.6665V4.1665"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M13.3333 1.6665V4.1665"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M2.91666 7.5752H17.0833"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M17.5 7.08317V14.1665C17.5 16.6665 16.25 18.3332 13.3333 18.3332H6.66667C3.75 18.3332 2.5 16.6665 2.5 14.1665V7.08317C2.5 4.58317 3.75 2.9165 6.66667 2.9165H13.3333C16.25 2.9165 17.5 4.58317 17.5 7.08317Z"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M13.0789 11.4167H13.0864"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M13.0789 13.9167H13.0864"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M9.99623 11.4167H10.0037"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M9.99623 13.9167H10.0037"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M6.91194 11.4167H6.91942"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M6.91194 13.9167H6.91942"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
     </svg>
@@ -943,34 +943,34 @@ export function IconSelectprice() {
     >
       <path
         d="M14.1667 17.0832H5.83332C3.33332 17.0832 1.66666 15.8332 1.66666 12.9165V7.08317C1.66666 4.1665 3.33332 2.9165 5.83332 2.9165H14.1667C16.6667 2.9165 18.3333 4.1665 18.3333 7.08317V12.9165C18.3333 15.8332 16.6667 17.0832 14.1667 17.0832Z"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M12.5 10C12.5 11.3807 11.3807 12.5 10 12.5C8.61929 12.5 7.5 11.3807 7.5 10C7.5 8.61929 8.61929 7.5 10 7.5C11.3807 7.5 12.5 8.61929 12.5 10Z"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M4.58334 7.9165V12.0832"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
       <path
         d="M15.4167 7.9165V12.0832"
-        stroke-width="1.5"
-        stroke-miterlimit="10"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeMiterlimit="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         stroke="#6A6A6A"
       />
     </svg>
@@ -986,7 +986,7 @@ export function IconUploadDucument() {
       xmlns="http://www.w3.org/2000/svg"
     >
       <circle opacity="0.1" cx="20" cy="20" r="20" fill="#4165B7" />
-      <g clip-path="url(#clip0_12137_19457)">
+      <g clipPath="url(#clip0_12137_19457)">
         <path
           d="M27.5 22.9995V26.7495C27.5 26.9484 27.421 27.1392 27.2803 27.2798C27.1397 27.4205 26.9489 27.4995 26.75 27.4995H13.25C13.0511 27.4995 12.8603 27.4205 12.7197 27.2798C12.579 27.1392 12.5 26.9484 12.5 26.7495V22.9995H11V26.7495C11 27.3462 11.2371 27.9185 11.659 28.3405C12.081 28.7624 12.6533 28.9995 13.25 28.9995H26.75C27.3467 28.9995 27.919 28.7624 28.341 28.3405C28.7629 27.9185 29 27.3462 29 26.7495V22.9995H27.5Z"
           fill="#4165B7"

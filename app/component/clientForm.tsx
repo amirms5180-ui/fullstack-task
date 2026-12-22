@@ -140,12 +140,12 @@ export default function ClientForm({ mode, defaultValues = {} }: Props) {
                     errors.platform ? "border-error-05" : "border-black-10"
                   }`}
                 >
-                  <option value="" disabled>
+                  <option value="" disabled >
                     Select Platform
                   </option>
 
                   {platforms.map((platform) => (
-                    <option key={platform} value={platform}>
+                    <option key={platform}  value={platform} className=" text-primary-05"   >
                       {platform}
                     </option>
                   ))}
