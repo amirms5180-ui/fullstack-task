@@ -103,8 +103,8 @@ export default function ProjectsSummary({
   const outerRadius = 92;
 
   const segmentsData = useMemo(() => {
-    let currentAngle = -90; // شروع از بالای دایره
-    const totalTicks = 72; // تعداد خطوط پله‌ای دور حلقه
+    let currentAngle = -90; 
+    const totalTicks = 72;  
 
     return items.map((item) => {
       const sweepAngle = (item.percentage / totalPercent) * 360;
@@ -166,7 +166,7 @@ export default function ProjectsSummary({
 
   return (
     <section
-      className={`relative flex h-[384px] w-full max-w-[384px] flex-col justify-between overflow-hidden rounded-2xl border border-[#ECEEF2] bg-white p-4 shadow-sm ${className}`}
+      className={`relative flex h-96 w-full max-w-[384px] flex-col justify-between overflow-hidden rounded-2xl border border-[#ECEEF2] bg-white p-4 shadow-sm ${className}`}
     >
       
       <div className="relative flex h-10 shrink-0 items-center gap-3 rounded-xl bg-[#F4F5F7] py-2 pr-4 pl-0">
@@ -180,7 +180,7 @@ export default function ProjectsSummary({
       <div className="relative flex min-h-0 flex-1 items-center justify-center">
         <svg
           viewBox="0 0 360 280"
-          className="h-full max-h-[268px] w-full overflow-visible"
+          className="h-full max-h-67 w-full overflow-visible"
           role="img"
           aria-label="Projects Summary Chart"
         >

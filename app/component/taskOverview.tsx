@@ -113,7 +113,7 @@ export default function TaskOverview({
   };
 
   return (
-    <section className="w-full rounded-2xl border border-[#ECEEF2] bg-white p-4 text-left shadow-sm h-[384px]">
+    <section className="w-full rounded-2xl border border-[#ECEEF2] bg-white p-4 text-left shadow-sm h-96">
       
       <div className="mb-3 flex items-center gap-3 rounded-xl bg-[#F4F5F7] py-2.5 pr-4 pl-0">
         <span className="block h-4 w-1 rounded-r-full bg-[#3B66F5]" />

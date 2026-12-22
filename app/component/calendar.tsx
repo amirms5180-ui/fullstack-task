@@ -79,7 +79,10 @@ export default function CalendarWidget({
   onSelectEvent?: (event: CalendarEvent) => void;
 }) {
   const [selectedMonth, setSelectedMonth] = useState<number>(2); // 2 = March
-  const days = useMemo(() => getWeekDaysForMonth(selectedMonth), [selectedMonth]);
+  const days = useMemo(
+    () => getWeekDaysForMonth(selectedMonth),
+    [selectedMonth],
+  );
   const [selectedDayIso, setSelectedDayIso] = useState<string>("2026-03-25");
 
   const handleMonthChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
@@ -91,15 +94,14 @@ export default function CalendarWidget({
 
   const dayEvents = useMemo(
     () => events.filter((ev) => ev.dayIso === selectedDayIso),
-    [events, selectedDayIso]
+    [events, selectedDayIso],
   );
 
   return (
-    <section className="flex h-[384px]  w-[820px] flex-col overflow-hidden rounded-2xl border border-[#ECEEF2] bg-white px-4 pt-3.5 pb-3 shadow-sm relative">
-      
-      <div className="mb-2.5 flex shrink-0 items-center justify-between gap-4 ">
+    <section className="relative flex h-96 w-205 flex-col overflow-hidden rounded-2xl border border-[#ECEEF2] bg-white px-4 pt-3.5 pb-3 shadow-sm">
+      <div className="mb-2.5 flex shrink-0 items-center justify-between gap-4">
         <div className="flex items-center gap-2.5">
-          <span className="h-4 w-1 rounded-r-full bg-[#3B66F5] absolute left-0" />
+          <span className="absolute left-0 h-4 w-1 rounded-r-full bg-[#3B66F5]" />
           <h2 className="text-base font-semibold text-[#1F242D]">Calendar</h2>
         </div>
 
@@ -133,10 +135,8 @@ export default function CalendarWidget({
         </div>
       </div>
 
-      {/* بدنه اصلی بدون اسکرول عمودی و افقی در عرض 661px */}
       <div className="flex min-h-0 flex-1 flex-col overflow-x-auto overflow-y-hidden">
-        <div className="flex h-full w-full min-w-[540px] flex-col">
-          {/* نوار روزهای هفته */}
+        <div className="flex h-full w-full min-w-135 flex-col">
           <div className="grid shrink-0 grid-cols-8 items-center border-b border-[#EEF0F4] pb-2">
             {days.map((day, index) => {
               const isSelected = day.iso === selectedDayIso;
@@ -145,9 +145,7 @@ export default function CalendarWidget({
                 <div
                   key={`${day.iso}-${index}`}
                   className={`flex items-center justify-center ${
-                    index !== days.length - 1
-                      ? "border-r border-[#EEF0F4]"
-                      : ""
+                    index !== days.length - 1 ? "border-r border-[#EEF0F4]" : ""
                   }`}
                 >
                   <button
@@ -179,7 +177,6 @@ export default function CalendarWidget({
             })}
           </div>
 
-          {/* تایم‌لاین ساعات و تسک‌ها */}
           <div className="relative flex-1 overflow-hidden pt-2">
             <div className="relative h-full">
               <div className="flex h-full flex-col justify-between">
@@ -203,7 +200,7 @@ export default function CalendarWidget({
                 ))}
               </div>
 
-              <div className="pointer-events-none absolute inset-0 left-[54px]">
+              <div className="pointer-events-none absolute inset-0 left-13.5">
                 {dayEvents.map((event) => (
                   <div
                     key={event.id}

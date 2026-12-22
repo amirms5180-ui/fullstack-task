@@ -8,14 +8,14 @@ const button=cva(
             variant:{
                 primary:" bg-primary-05 text-white hover:bg-primary-02 cursor-pointer ",
                 outline:" bg-transparent border border-primary-05  text-primary-05 ",
-                soft:" bg-primary-12 border-primary-05 text-primary-05  border border-primary-05",
+                soft:" bg-primary-12 border-primary-05 text-primary-05  border",
                 tertiary:"border-0 text-primary-05 underline ",
                 disable:"border-0 bg-black-10 text-black-08"
             },
              size: {
-             small: "px-10 pt-[10px] pb-[9px] text-body-sm",
-              medium: "py-[10px] px-10 text-body-md",
-             large: " px-10 pt-[14px] pb-[13] text-body-lg",
+             small: "px-10 pt-2.5 pb-2.25 text-body-sm",
+              medium: "py-2.5 px-10 text-body-md",
+             large: " px-10 pt-3.5 pb-[13] text-body-lg",
             },
            
         },

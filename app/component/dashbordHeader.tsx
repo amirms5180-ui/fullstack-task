@@ -14,7 +14,7 @@ export default function () {
     { title: "Total Task", price: "25", date: "vs Last month" },
   ];
   return (
-    <div className="flex gap-8 h-[134px]">
+    <div className="flex h-33.5 gap-8">
       {heade.map((heads) => (
         <div
           key={heads.title}
